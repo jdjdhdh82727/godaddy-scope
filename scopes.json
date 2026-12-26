@@ -1,0 +1,414 @@
+{
+  "data": [
+    {
+      "commands": [
+        "platform app onboard",
+        "platform app init",
+        "platform app import",
+        "platform app update",
+        "platform app enable",
+        "platform app disable",
+        "platform app enablement",
+        "platform app archive",
+        "platform app release",
+        "platform app deploy",
+        "platform app add native-extension"
+      ],
+      "default": true,
+      "description": "Read the caller's registered applications",
+      "scope": "apps.app-registry:read"
+    },
+    {
+      "commands": [
+        "platform app onboard",
+        "platform app init",
+        "platform app update",
+        "platform app enable",
+        "platform app disable",
+        "platform app archive",
+        "platform app release",
+        "platform app deploy",
+        "platform app add native-extension"
+      ],
+      "default": true,
+      "description": "Create, update, or archive the caller's registered applications",
+      "scope": "apps.app-registry:write"
+    },
+    {
+      "commands": [
+        "dns list",
+        "dns export",
+        "domain list",
+        "domain get",
+        "domain available",
+        "domain suggest",
+        "domain agreement",
+        "domain quote",
+        "domain purchase",
+        "domain operation status",
+        "domain renewal quote",
+        "domain renewal purchase"
+      ],
+      "default": true,
+      "description": "Read domains, availability, suggestions, quotes, and DNS records",
+      "scope": "domains.domain:read"
+    },
+    {
+      "commands": [
+        "dns add",
+        "dns set",
+        "dns delete",
+        "dns import"
+      ],
+      "default": true,
+      "description": "Create, replace, or delete DNS records",
+      "scope": "domains.dns:update"
+    },
+    {
+      "commands": [
+        "hosting app list",
+        "hosting app get",
+        "hosting app status",
+        "hosting deployment list",
+        "hosting deployment get",
+        "hosting runtime get",
+        "hosting operation get"
+      ],
+      "default": true,
+      "description": "Read hosting applications",
+      "scope": "hosting.application:read"
+    },
+    {
+      "commands": [
+        "hosting app create"
+      ],
+      "default": true,
+      "description": "Create a hosting application",
+      "scope": "hosting.application:create"
+    },
+    {
+      "commands": [
+        "hosting app update"
+      ],
+      "default": true,
+      "description": "Update a hosting application",
+      "scope": "hosting.application:update"
+    },
+    {
+      "commands": [
+        "db tunnel",
+        "hosting app restart",
+        "hosting app publish",
+        "hosting app unpublish",
+        "hosting deployment publish"
+      ],
+      "default": true,
+      "description": "Trigger deployments, restarts, and publish-state changes",
+      "scope": "hosting.deployment:execute"
+    },
+    {
+      "commands": [
+        "hosting source status"
+      ],
+      "default": true,
+      "description": "Read source imports for hosting applications",
+      "scope": "hosting.source:read"
+    },
+    {
+      "commands": [
+        "hosting source upload",
+        "hosting source github"
+      ],
+      "default": true,
+      "description": "Create source imports for hosting applications",
+      "scope": "hosting.source:write"
+    },
+    {
+      "commands": [
+        "hosting secret list"
+      ],
+      "default": true,
+      "description": "Read application secret names",
+      "scope": "hosting.secret:read"
+    },
+    {
+      "commands": [
+        "hosting secret create",
+        "hosting secret update",
+        "hosting secret delete",
+        "hosting secret sync"
+      ],
+      "default": true,
+      "description": "Create, update, or delete application secrets",
+      "scope": "hosting.secret:write"
+    },
+    {
+      "commands": [
+        "hosting plugin list",
+        "hosting plugin update",
+        "hosting plugin activate",
+        "hosting plugin deactivate",
+        "hosting theme list",
+        "hosting core version",
+        "hosting cache flush"
+      ],
+      "default": true,
+      "description": "Check availability and read results for WordPress site commands",
+      "scope": "hosting.execution:read"
+    },
+    {
+      "commands": [
+        "hosting log list"
+      ],
+      "default": true,
+      "description": "Read application logs",
+      "scope": "hosting.log:read"
+    },
+    {
+      "commands": [
+        "hosting domain list",
+        "hosting domain get"
+      ],
+      "default": true,
+      "description": "Read domains attached to hosting applications",
+      "scope": "hosting.domain:read"
+    },
+    {
+      "commands": [
+        "hosting domain attach",
+        "hosting domain detach"
+      ],
+      "default": true,
+      "description": "Attach or detach domains from hosting applications",
+      "scope": "hosting.domain:write"
+    },
+    {
+      "commands": [
+        "hosting subscription list",
+        "hosting subscription get"
+      ],
+      "default": true,
+      "description": "Read hosting subscriptions",
+      "scope": "hosting.subscription:read"
+    },
+    {
+      "commands": [
+        "hosting subscription attach"
+      ],
+      "default": true,
+      "description": "Attach a hosting subscription to an application",
+      "scope": "hosting.subscription:write"
+    },
+    {
+      "commands": [
+        "hosting vps list",
+        "hosting vps get",
+        "hosting vps start",
+        "hosting vps stop",
+        "hosting vps restart",
+        "hosting vps operation get"
+      ],
+      "default": true,
+      "description": "Read virtual private servers",
+      "scope": "hosting.server:read"
+    },
+    {
+      "commands": [
+        "email list",
+        "email get",
+        "email check-eligibility"
+      ],
+      "default": true,
+      "description": "Read mailboxes and check mailbox-creation eligibility",
+      "scope": "email.mailbox:read"
+    },
+    {
+      "commands": [
+        "email create"
+      ],
+      "default": true,
+      "description": "Create a mailbox",
+      "scope": "email.mailbox:create"
+    },
+    {
+      "commands": [
+        "malware scan run"
+      ],
+      "default": true,
+      "description": "Trigger an on-demand malware scan",
+      "scope": "security.website-security-scan:execute"
+    },
+    {
+      "commands": [
+        "shopping catalog category",
+        "shopping catalog search",
+        "shopping catalog lookup",
+        "shopping catalog get"
+      ],
+      "default": true,
+      "description": "Browse and resolve Shopping catalog products",
+      "scope": "shopping.catalog:read"
+    },
+    {
+      "commands": [
+        "commerce store create",
+        "commerce store get",
+        "commerce store use"
+      ],
+      "default": true,
+      "description": "Read a Commerce store's details",
+      "scope": "commerce.store:read"
+    },
+    {
+      "commands": [
+        "commerce store create"
+      ],
+      "default": true,
+      "description": "Create sandbox test stores",
+      "scope": "commerce.onboarding-application:write"
+    },
+    {
+      "commands": [
+        "commerce store create"
+      ],
+      "default": true,
+      "description": "Tell whether a Commerce store is a sandbox test store",
+      "scope": "commerce.business:read"
+    },
+    {
+      "commands": [
+        "commerce catalog product list",
+        "commerce catalog product get"
+      ],
+      "default": true,
+      "description": "Read the products in a Commerce store's catalog",
+      "scope": "commerce.product:read"
+    },
+    {
+      "commands": [
+        "domain-connect template create",
+        "domain-connect template validate",
+        "domain-connect template submit"
+      ],
+      "default": false,
+      "description": "Validate a Domain Connect template without side effects",
+      "scope": "domains.domain-connect-template:read"
+    },
+    {
+      "commands": [
+        "domain-connect template create",
+        "domain-connect template submit"
+      ],
+      "default": false,
+      "description": "Submit a Domain Connect template for publication",
+      "scope": "domains.domain-connect-template:write"
+    },
+    {
+      "commands": [
+        "domain purchase"
+      ],
+      "default": false,
+      "description": "Register a domain",
+      "scope": "domains.domain:create"
+    },
+    {
+      "commands": [
+        "domain nameserver set"
+      ],
+      "default": false,
+      "description": "Replace a domain's nameservers",
+      "scope": "domains.nameserver:update"
+    },
+    {
+      "commands": [
+        "domain auto-renew set",
+        "domain renewal purchase",
+        "domain transfer-lock set"
+      ],
+      "default": false,
+      "description": "Update domain settings (auto-renew, transfer lock) and renew domains",
+      "scope": "domains.domain:update"
+    },
+    {
+      "commands": [
+        "hosting plugin list",
+        "hosting plugin update",
+        "hosting plugin activate",
+        "hosting plugin deactivate",
+        "hosting theme list",
+        "hosting core version",
+        "hosting cache flush"
+      ],
+      "default": false,
+      "description": "Run commands on a live WordPress site",
+      "scope": "hosting.execution:execute"
+    },
+    {
+      "commands": [
+        "hosting vps start",
+        "hosting vps stop",
+        "hosting vps restart"
+      ],
+      "default": false,
+      "description": "Start, stop, and restart virtual private servers",
+      "scope": "hosting.server:execute"
+    },
+    {
+      "commands": [
+        "hosting app delete"
+      ],
+      "default": false,
+      "description": "Delete a hosting application",
+      "scope": "hosting.application:delete"
+    },
+    {
+      "commands": [
+        "db tunnel"
+      ],
+      "default": false,
+      "description": "Open a MySQL tunnel to a Node.js or Managed WordPress app's database",
+      "scope": "hosting.database.tunnel:execute"
+    },
+    {
+      "commands": [
+        "shopping checkout create",
+        "shopping checkout get",
+        "shopping checkout update",
+        "shopping checkout complete"
+      ],
+      "default": false,
+      "description": "Create, update, read, and complete Shopping checkout sessions",
+      "scope": "shopping.checkout:execute"
+    },
+    {
+      "commands": [
+        "shopping checkout create",
+        "shopping checkout get",
+        "shopping checkout update",
+        "shopping checkout complete",
+        "shopping order get"
+      ],
+      "default": false,
+      "description": "Read completed Shopping orders",
+      "scope": "shopping.order:read"
+    },
+    {
+      "commands": [],
+      "default": true,
+      "description": "Request a refresh token",
+      "scope": "offline_access"
+    },
+    {
+      "commands": [],
+      "default": true,
+      "description": "Mark the request as an OIDC identity request",
+      "scope": "openid"
+    },
+    {
+      "commands": [],
+      "default": true,
+      "description": "Request standard OIDC profile claims on the token",
+      "scope": "profile"
+    }
+  ]
+}
